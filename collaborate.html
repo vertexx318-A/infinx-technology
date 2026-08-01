@@ -19,6 +19,7 @@
     --mono: "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
   }
   *{box-sizing:border-box;}
+  [hidden]{display:none !important;}
   html{scroll-behavior:smooth;}
   body{
     margin:0;
@@ -161,6 +162,75 @@
   }
   .division p{margin-top:16px;font-size:14px;line-height:1.6;color:var(--muted);}
 
+  /* featured division (Track 03 — flagship offer, spans full width) */
+  .division.featured{
+    grid-column:1 / -1;
+    background:linear-gradient(135deg, #eef2ff 0%, #ffffff 55%);
+    border:1.5px solid var(--blue);
+    padding:40px;
+    box-shadow:0 20px 40px -24px rgba(36,84,232,.35);
+  }
+  .division.featured h3{font-size:26px;margin-top:14px;letter-spacing:-.01em;}
+  .division.featured p{font-size:15px;max-width:680px;}
+  .badge{
+    display:inline-flex;align-items:center;gap:8px;margin-top:14px;
+    padding:7px 16px;border-radius:999px;
+    background:rgba(245,166,35,.14);border:1px solid rgba(245,166,35,.45);
+    font-family:var(--mono);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;
+    color:#9a5b06;
+  }
+  .division-cta{margin-top:24px;}
+
+  /* track selector */
+  .track-select{margin-top:40px;display:flex;flex-wrap:wrap;gap:12px;}
+  .track-pill{
+    font-family:var(--mono);font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;
+    padding:12px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);
+    cursor:pointer;transition:all .2s ease;
+  }
+  .track-pill:hover{border-color:var(--blue);color:var(--ink);}
+  .track-pill.active{background:var(--ink);border-color:var(--ink);color:#fff;}
+  .track-pill.featured-pill{border-color:rgba(245,166,35,.6);color:#9a5b06;}
+  .track-pill.featured-pill.active{background:var(--amber);border-color:var(--amber);color:var(--ink);}
+
+  /* callout banner */
+  .callout-banner{
+    margin-top:32px;display:flex;gap:20px;align-items:flex-start;
+    background:#fff7e8;border:1px solid rgba(245,166,35,.45);border-radius:14px;padding:28px 32px;
+  }
+  .callout-banner .callout-icon{font-size:28px;line-height:1;}
+  .callout-banner strong{display:block;font-size:16px;margin-bottom:8px;}
+  .callout-banner p{margin:0;font-size:15px;line-height:1.65;color:#5b4a1f;font-style:italic;}
+
+  /* intake forms */
+  .intake-form{margin-top:32px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:44px;}
+  .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+  @media (max-width:700px){ .form-grid{grid-template-columns:1fr;} }
+  .form-field{display:flex;flex-direction:column;gap:8px;}
+  .form-field.full{grid-column:1 / -1;}
+  .form-field label{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);}
+  .form-field input[type=text],
+  .form-field input[type=tel],
+  .form-field textarea{
+    font-family:var(--sans);font-size:15px;color:var(--ink);
+    border:1px solid var(--line);border-radius:8px;padding:12px 14px;background:var(--panel);
+    transition:border-color .2s ease, background .2s ease;
+  }
+  .form-field input:focus,.form-field textarea:focus{outline:none;border-color:var(--blue);background:#fff;}
+  .form-field textarea{resize:vertical;min-height:96px;font-family:var(--sans);}
+  .choice-group{display:flex;flex-wrap:wrap;gap:10px;}
+  .choice{position:relative;}
+  .choice input{position:absolute;opacity:0;width:0;height:0;}
+  .choice span{
+    display:inline-flex;flex-direction:column;gap:2px;
+    font-size:13px;padding:10px 16px;border-radius:8px;border:1px solid var(--line);background:var(--panel);
+    cursor:pointer;transition:all .2s ease;line-height:1.4;
+  }
+  .choice span small{font-size:11px;color:var(--muted);font-weight:400;}
+  .choice input:checked + span{border-color:var(--blue);background:rgba(36,84,232,.08);color:var(--blue);}
+  .choice input:checked + span small{color:var(--blue);opacity:.8;}
+  .form-submit-row{margin-top:8px;display:flex;justify-content:flex-end;}
+
   /* process steps */
   .process-grid{margin-top:56px;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
   @media (max-width:900px){ .process-grid{grid-template-columns:repeat(2,1fr);} }
@@ -252,7 +322,13 @@
     <div class="eco-grid stagger">
       <div class="division reveal" style="--i:0"><span class="div-num">TRACK.01</span><h3>SaaS &amp; Product Builds</h3><span class="div-tag">Software Engineering</span><p>From a whiteboard idea to a production-grade platform — architected to scale with your first users and your millionth.</p></div>
       <div class="division reveal" style="--i:1"><span class="div-num">TRACK.02</span><h3>Documentary &amp; Brand Media</h3><span class="div-tag">Media &amp; Narrative</span><p>Documentary-grade storytelling that turns a founder&rsquo;s vision, or a company&rsquo;s mission, into content people actually remember.</p></div>
-      <div class="division reveal" style="--i:2"><span class="div-num">TRACK.03</span><h3>Enterprise Automation</h3><span class="div-tag">AI Pipelines &amp; Workflow</span><p>We find the manual work between your systems and your teams, and we build the automation that quietly removes it.</p></div>
+      <div class="division featured reveal" style="--i:2">
+        <span class="div-num">TRACK.03</span>
+        <h3>03. LOCAL BRAND 360&deg; DIGITAL INVESTMENT</h3>
+        <span class="badge">&#128640; We Handle 100% of Your Digital Work</span>
+        <p>Have an established local brand or high-potential business? We invest end-to-end technology, full-suite marketing, visual branding, and content production at zero upfront agency cost in exchange for joint venture or revenue-share partnerships.</p>
+        <a href="#start" class="btn division-cta" data-track-link="3">Explore This Track &rarr;</a>
+      </div>
       <div class="division reveal" style="--i:3"><span class="div-num">TRACK.04</span><h3>Acquisition &amp; Campaigns</h3><span class="div-tag">Growth &amp; Positioning</span><p>Funnels, positioning, and market-dominance frameworks — designed to convert attention into a pipeline you can forecast.</p></div>
     </div>
   </div>
@@ -279,14 +355,82 @@
   <div class="wrap">
     <div class="reveal">
       <div class="label" style="margin-bottom:12px;display:block;">Intake.07</div>
-      <div class="briefing-card">
-        <div>
-          <div class="eyebrow"><span class="label">Start the Conversation</span></div>
-          <h2>Tell us what you&rsquo;re building.</h2>
-          <p>Share the vision, the timeline, and the scale. We&rsquo;ll follow up with how Infinex would approach it — reviewed by a strategist, not a bot.</p>
-        </div>
-        <a href="mailto:hello@infinex.tech?subject=Let%27s%20Collaborate" class="btn">Start the Conversation</a>
+      <div class="eyebrow"><span class="label">Start the Conversation</span></div>
+      <h2 class="section-title">Tell us what you&rsquo;re building.</h2>
+      <p class="section-sub">Pick the track that fits — the form below adjusts to ask the right questions.</p>
+
+      <div class="track-select" id="trackSelect">
+        <button type="button" class="track-pill" data-track="1">01 &middot; SaaS &amp; Product</button>
+        <button type="button" class="track-pill" data-track="2">02 &middot; Documentary &amp; Media</button>
+        <button type="button" class="track-pill featured-pill" data-track="3">03 &middot; 360&deg; Digital Investment</button>
+        <button type="button" class="track-pill" data-track="4">04 &middot; Acquisition &amp; Campaigns</button>
       </div>
+
+      <div class="callout-banner" id="calloutBanner" hidden>
+        <span class="callout-icon">&#128161;</span>
+        <div>
+          <strong>The Infinex Digital Investment Guarantee</strong>
+          <p>&ldquo;You run the offline operations, inventory, and physical service. We build, manage, and scale your entire online presence — from tech architecture and brand identity to daily marketing and high-impact content creation — at zero upfront cost.&rdquo;</p>
+        </div>
+      </div>
+
+      <!-- generic intake: tracks 01, 02, 04 -->
+      <form class="intake-form" id="genericForm">
+        <div class="form-grid">
+          <div class="form-field"><label for="gName">Name</label><input type="text" id="gName" required /></div>
+          <div class="form-field"><label for="gContact">Email or WhatsApp</label><input type="text" id="gContact" required /></div>
+          <div class="form-field full"><label for="gBusiness">Business / Project</label><input type="text" id="gBusiness" /></div>
+          <div class="form-field full"><label for="gMessage">What are you building?</label><textarea id="gMessage" placeholder="Objective, timeline, and scale..."></textarea></div>
+        </div>
+        <div class="form-submit-row"><button type="submit" class="btn">Start the Conversation</button></div>
+      </form>
+
+      <!-- Track 03 dynamic intake: Local Brand 360° Digital Investment -->
+      <form class="intake-form" id="track3Form" hidden>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="t3Business">Business Name</label>
+            <input type="text" id="t3Business" required />
+          </div>
+          <div class="form-field">
+            <label for="t3Sector">Sector</label>
+            <input type="text" id="t3Sector" placeholder="Hospital/Clinic, Restaurant Chain, Retail Store, Real Estate, Local Service" />
+          </div>
+
+          <div class="form-field full">
+            <label>Current Business Stage</label>
+            <div class="choice-group">
+              <label class="choice"><input type="radio" name="stage" value="Active Operations with Existing Revenue" /><span>Active Operations with Existing Revenue</span></label>
+              <label class="choice"><input type="radio" name="stage" value="Launching a New Regional Brand" /><span>Launching a New Regional Brand</span></label>
+              <label class="choice"><input type="radio" name="stage" value="Scaling to Multiple Cities / Outlets" /><span>Scaling to Multiple Cities / Outlets</span></label>
+            </div>
+          </div>
+
+          <div class="form-field full">
+            <label>What Digital Work Do You Need Us to Take Over? (select all that apply)</label>
+            <div class="choice-group">
+              <label class="choice"><input type="checkbox" value="End-to-End Technology (Custom Web/App, Smart QR Systems, SaaS Automation)" /><span>End-to-End Technology<small>Custom Web/App, Smart QR Systems, SaaS Automation</small></span></label>
+              <label class="choice"><input type="checkbox" value="Brand Identity &amp; Design (Logo, Visual Aesthetics, Packaging, Merch)" /><span>Brand Identity &amp; Design<small>Logo, Visual Aesthetics, Packaging, Merch</small></span></label>
+              <label class="choice"><input type="checkbox" value="Marketing &amp; Growth Strategy (Local SEO, GMB Automation, Digital Campaigns)" /><span>Marketing &amp; Growth Strategy<small>Local SEO, GMB Automation, Digital Campaigns</small></span></label>
+              <label class="choice"><input type="checkbox" value="Content Creation &amp; Media (Short-Form Videos/Reels, Commercial Photography, Brand Storytelling)" /><span>Content Creation &amp; Media<small>Short-Form Videos/Reels, Commercial Photography, Brand Storytelling</small></span></label>
+            </div>
+          </div>
+
+          <div class="form-field full">
+            <label>Proposed Co-Investment Model</label>
+            <div class="choice-group">
+              <label class="choice"><input type="radio" name="model" value="Revenue Share on Digital Sales / Orders" /><span>Revenue Share on Digital Sales / Orders</span></label>
+              <label class="choice"><input type="radio" name="model" value="Equity / Joint Venture Ownership" /><span>Equity / Joint Venture Ownership</span></label>
+              <label class="choice"><input type="radio" name="model" value="Custom Performance Hybrid" /><span>Custom Performance Hybrid</span></label>
+            </div>
+          </div>
+
+          <div class="form-field"><label for="t3Name">Contact Name</label><input type="text" id="t3Name" required /></div>
+          <div class="form-field"><label for="t3Whatsapp">WhatsApp Number</label><input type="tel" id="t3Whatsapp" required /></div>
+          <div class="form-field full"><label for="t3City">Business City / Region</label><input type="text" id="t3City" /></div>
+        </div>
+        <div class="form-submit-row"><button type="submit" class="btn">Submit Investment Inquiry</button></div>
+      </form>
     </div>
   </div>
 </section>
@@ -353,6 +497,83 @@
     });
   }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
   revealEls.forEach(function(el){ io.observe(el); });
+
+  // ---- track selector + dynamic intake form ----
+  (function(){
+    var pills = document.querySelectorAll('.track-pill');
+    var banner = document.getElementById('calloutBanner');
+    var genericForm = document.getElementById('genericForm');
+    var track3Form = document.getElementById('track3Form');
+    if(!genericForm || !track3Form) return;
+
+    function selectTrack(track){
+      pills.forEach(function(p){ p.classList.toggle('active', p.dataset.track === track); });
+      var isTrack3 = track === '3';
+      banner.hidden = !isTrack3;
+      genericForm.hidden = isTrack3;
+      track3Form.hidden = !isTrack3;
+    }
+
+    pills.forEach(function(p){
+      p.addEventListener('click', function(){ selectTrack(p.dataset.track); });
+    });
+
+    // secondary entry points (e.g. the featured Track 03 card's "Explore This Track" link)
+    document.querySelectorAll('[data-track-link]').forEach(function(el){
+      el.addEventListener('click', function(){ selectTrack(el.getAttribute('data-track-link')); });
+    });
+
+    function buildMailto(subject, bodyLines){
+      var body = bodyLines.join('\n');
+      return 'mailto:hello@infinex.tech?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    }
+
+    genericForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('gName').value;
+      var contact = document.getElementById('gContact').value;
+      var business = document.getElementById('gBusiness').value;
+      var message = document.getElementById('gMessage').value;
+      var lines = [
+        'Name: ' + name,
+        'Email/WhatsApp: ' + contact,
+        'Business/Project: ' + business,
+        '',
+        message
+      ];
+      window.location.href = buildMailto('New Collaboration Inquiry — ' + (business || name), lines);
+    });
+
+    track3Form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var business = document.getElementById('t3Business').value;
+      var sector = document.getElementById('t3Sector').value;
+      var stageEl = track3Form.querySelector('input[name=stage]:checked');
+      var stage = stageEl ? stageEl.value : 'Not specified';
+      var workEls = track3Form.querySelectorAll('input[type=checkbox]:checked');
+      var work = Array.prototype.map.call(workEls, function(c){ return c.value; });
+      var modelEl = track3Form.querySelector('input[name=model]:checked');
+      var model = modelEl ? modelEl.value : 'Not specified';
+      var name = document.getElementById('t3Name').value;
+      var whatsapp = document.getElementById('t3Whatsapp').value;
+      var city = document.getElementById('t3City').value;
+
+      var lines = [
+        'TRACK 03 — LOCAL BRAND 360° DIGITAL INVESTMENT',
+        '',
+        'Business Name: ' + business,
+        'Sector: ' + sector,
+        'Current Business Stage: ' + stage,
+        'Digital Work Requested: ' + (work.length ? work.join('; ') : 'Not specified'),
+        'Proposed Co-Investment Model: ' + model,
+        '',
+        'Contact Name: ' + name,
+        'WhatsApp: ' + whatsapp,
+        'City/Region: ' + city
+      ];
+      window.location.href = buildMailto('360° Digital Investment Inquiry — ' + business, lines);
+    });
+  })();
 
   // ---- 3D particle network background (raw WebGL, no dependencies) ----
   (function(){
