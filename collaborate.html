@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Collaborate — Infinex</title>
-<meta name="description" content="Great platforms, campaigns, and systems aren't built in isolation. Tell Infinex what you're building — we bring the engineering, design, and strategic execution to make it real." />
+<meta name="description" content="Infinex Technology funds, builds, and markets your local brand's entire digital presence at zero upfront cost — in exchange for revenue share or equity. No invoices. No retainers. Just a true partnership." />
 <style>
   :root{
     --ink:#0c0e14;
@@ -179,7 +179,20 @@
     font-family:var(--mono);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;
     color:#9a5b06;
   }
-  .division-cta{margin-top:24px;}
+  .division-cta{margin-top:28px;}
+  .offer-bullets{
+    list-style:none;margin:28px 0 0;padding:0;
+    display:grid;grid-template-columns:repeat(2,1fr);gap:14px 24px;max-width:680px;
+  }
+  @media (max-width:700px){ .offer-bullets{grid-template-columns:1fr;} }
+  .offer-bullets li{
+    display:flex;flex-direction:column;gap:4px;
+    padding:14px 18px;background:rgba(255,255,255,.6);border:1px solid rgba(36,84,232,.18);border-radius:10px;
+  }
+  .offer-bullets li strong{font-size:14px;color:var(--ink);}
+  .offer-bullets li strong::before{content:"\2713  ";color:var(--blue);}
+  .offer-bullets li span{font-size:12.5px;color:var(--muted);line-height:1.4;}
+  .offer-fineprint{margin-top:22px;font-size:13px;color:var(--muted);font-style:italic;max-width:640px;}
 
   /* track selector */
   .track-select{margin-top:40px;display:flex;flex-wrap:wrap;gap:12px;}
@@ -290,17 +303,17 @@
   <div class="hero-fade"></div>
   <div class="hero-inner">
     <div class="meta-row">
-      <span><span class="dot-online"></span>REF. INFX&mdash;07 / PARTNERSHIP TRACK</span>
+      <span><span class="dot-online"></span>REF. INFX&mdash;07 / 360&deg; DIGITAL INVESTMENT</span>
       <span>26.1445&deg;N / 91.7362&deg;E</span>
     </div>
 
     <div class="hero-content">
-      <div class="reveal-item eyebrow"><span class="label">Let&rsquo;s Build Together</span></div>
-      <h1 class="headline reveal-item">Let&rsquo;s create something <span class="accent">amazing</span> together.</h1>
-      <p class="hero-sub reveal-item">Great platforms, campaigns, and systems aren&rsquo;t built in isolation. Whether you have a groundbreaking SaaS idea, a documentary concept, or an enterprise challenge — we bring the engineering, design, and strategic execution to make it real.</p>
+      <div class="reveal-item eyebrow"><span class="label">Zero-Cost Digital Partnership</span></div>
+      <h1 class="headline reveal-item">We invest in your brand&rsquo;s digital future — at <span class="accent">zero cost</span> to you.</h1>
+      <p class="hero-sub reveal-item">Have an established local business with real revenue? Infinex Technology funds, builds, and manages your entire online presence — technology, branding, marketing, and content — in exchange for a share in the upside. No invoices. No agency retainers. Just a true partnership.</p>
       <div class="cta-row reveal-item">
-        <a href="#start" class="btn">Start the Conversation</a>
-        <a href="#ways" class="btn-ghost">See How We Collaborate &rarr;</a>
+        <a href="#start" class="btn">Claim Your Free Digital Build-Out</a>
+        <a href="#ways" class="btn-ghost">See What&rsquo;s Included &rarr;</a>
       </div>
     </div>
 
@@ -314,22 +327,29 @@
 <section id="ways">
   <div class="wrap">
     <div class="reveal">
-      <div class="eyebrow"><span class="label">Collaboration Tracks</span></div>
-      <h2 class="section-title">Bring the Vision. We Bring the System.</h2>
-      <p class="section-sub">However the idea shows up — a product, a campaign, or an operational bottleneck — it plugs into the same engine. Four ways teams typically start working with us.</p>
+      <div class="eyebrow"><span class="label">The 360&deg; Digital Investment Program</span></div>
+      <h2 class="section-title">You run the business. We build the empire around it.</h2>
+      <p class="section-sub">This isn&rsquo;t a service package — it&rsquo;s an investment. Infinex Technology takes on 100% of the digital risk and cost for select local brands, and we only get paid when you grow.</p>
     </div>
 
     <div class="eco-grid stagger">
-      <div class="division reveal" style="--i:0"><span class="div-num">TRACK.01</span><h3>SaaS &amp; Product Builds</h3><span class="div-tag">Software Engineering</span><p>From a whiteboard idea to a production-grade platform — architected to scale with your first users and your millionth.</p></div>
-      <div class="division reveal" style="--i:1"><span class="div-num">TRACK.02</span><h3>Documentary &amp; Brand Media</h3><span class="div-tag">Media &amp; Narrative</span><p>Documentary-grade storytelling that turns a founder&rsquo;s vision, or a company&rsquo;s mission, into content people actually remember.</p></div>
-      <div class="division featured reveal" style="--i:2">
-        <span class="div-num">TRACK.03</span>
-        <h3>03. LOCAL BRAND 360&deg; DIGITAL INVESTMENT</h3>
+      <div class="division featured reveal" style="--i:0">
+        <span class="div-num">PROGRAM.360</span>
+        <h3>LOCAL BRAND 360&deg; DIGITAL INVESTMENT</h3>
         <span class="badge">&#128640; We Handle 100% of Your Digital Work</span>
-        <p>Have an established local brand or high-potential business? We invest end-to-end technology, full-suite marketing, visual branding, and content production at zero upfront agency cost in exchange for joint venture or revenue-share partnerships.</p>
-        <a href="#start" class="btn division-cta" data-track-link="3">Explore This Track &rarr;</a>
+        <p>If you&rsquo;re running a real business — a clinic, a restaurant group, a retail chain, a real estate firm — chances are your digital presence is years behind your ambition. We fix that completely, and we fund it ourselves. Infinex becomes your entire digital department: custom technology, brand identity, marketing, and content — engineered and executed at our expense. In return, we ask for a stake in what we help you build.</p>
+
+        <ul class="offer-bullets">
+          <li><strong>Custom Tech &amp; Automation</strong><span>Web/app builds, smart QR systems, SaaS-grade automation</span></li>
+          <li><strong>Full Brand Identity</strong><span>Logo, visual system, packaging, merch</span></li>
+          <li><strong>Marketing &amp; Growth</strong><span>Local SEO, Google Business automation, paid &amp; organic campaigns</span></li>
+          <li><strong>Content &amp; Media</strong><span>Short-form video, commercial photography, brand storytelling</span></li>
+        </ul>
+
+        <p class="offer-fineprint">Built for brands with real revenue and regional ambition — not startups, not idea-stage. We take on a limited number of partners at a time so every build gets senior attention.</p>
+
+        <a href="#start" class="btn division-cta">Apply for the Investment Program &rarr;</a>
       </div>
-      <div class="division reveal" style="--i:3"><span class="div-num">TRACK.04</span><h3>Acquisition &amp; Campaigns</h3><span class="div-tag">Growth &amp; Positioning</span><p>Funnels, positioning, and market-dominance frameworks — designed to convert attention into a pipeline you can forecast.</p></div>
     </div>
   </div>
 </section>
@@ -337,16 +357,16 @@
 <section class="panel-bg">
   <div class="wrap">
     <div class="reveal">
-      <div class="eyebrow"><span class="label">How It Works</span></div>
-      <h2 class="section-title">Four Steps, No Guesswork.</h2>
-      <p class="section-sub">Every collaboration follows the same disciplined path, regardless of size.</p>
+      <div class="eyebrow"><span class="label">How the Partnership Works</span></div>
+      <h2 class="section-title">Four steps from application to launch.</h2>
+      <p class="section-sub">No lengthy sales cycle. No retainer invoices. Just a clear path to a fully-funded digital transformation.</p>
     </div>
 
     <div class="process-grid stagger">
-      <div class="step reveal" style="--i:0"><span class="step-num">01</span><h3>Share the Brief</h3><p>Tell us the objective, the constraints, and the timeline.</p></div>
-      <div class="step reveal" style="--i:1"><span class="step-num">02</span><h3>Strategy Review</h3><p>A strategist — not a bot — maps the approach and scope.</p></div>
-      <div class="step reveal" style="--i:2"><span class="step-num">03</span><h3>Build &amp; Iterate</h3><p>Engineering, design, and media move in parallel, in the open.</p></div>
-      <div class="step reveal" style="--i:3"><span class="step-num">04</span><h3>Launch &amp; Scale</h3><p>We stay in the system after launch — not just at delivery.</p></div>
+      <div class="step reveal" style="--i:0"><span class="step-num">01</span><h3>Apply</h3><p>Tell us about your business, current revenue, and where you want to go.</p></div>
+      <div class="step reveal" style="--i:1"><span class="step-num">02</span><h3>Investment Review</h3><p>Our team evaluates fit and proposes a co-investment model — revenue share, equity, or hybrid.</p></div>
+      <div class="step reveal" style="--i:2"><span class="step-num">03</span><h3>We Build, You Approve</h3><p>Technology, brand, and content move in parallel — at our cost, on our timeline.</p></div>
+      <div class="step reveal" style="--i:3"><span class="step-num">04</span><h3>Launch &amp; Scale Together</h3><p>We stay in the system after launch, scaling your digital presence as your business grows.</p></div>
     </div>
   </div>
 </section>
@@ -355,18 +375,11 @@
   <div class="wrap">
     <div class="reveal">
       <div class="label" style="margin-bottom:12px;display:block;">Intake.07</div>
-      <div class="eyebrow"><span class="label">Start the Conversation</span></div>
-      <h2 class="section-title">Tell us what you&rsquo;re building.</h2>
-      <p class="section-sub">Pick the track that fits — the form below adjusts to ask the right questions.</p>
+      <div class="eyebrow"><span class="label">Claim Your Spot</span></div>
+      <h2 class="section-title">Claim your zero-cost digital build-out.</h2>
+      <p class="section-sub">Tell us about your business below. If you qualify, our team will reach out within 2 business days to scope your investment plan — no cost, no obligation, no fine print.</p>
 
-      <div class="track-select" id="trackSelect">
-        <button type="button" class="track-pill" data-track="1">01 &middot; SaaS &amp; Product</button>
-        <button type="button" class="track-pill" data-track="2">02 &middot; Documentary &amp; Media</button>
-        <button type="button" class="track-pill featured-pill" data-track="3">03 &middot; 360&deg; Digital Investment</button>
-        <button type="button" class="track-pill" data-track="4">04 &middot; Acquisition &amp; Campaigns</button>
-      </div>
-
-      <div class="callout-banner" id="calloutBanner" hidden>
+      <div class="callout-banner" id="calloutBanner">
         <span class="callout-icon">&#128161;</span>
         <div>
           <strong>The Infinex Digital Investment Guarantee</strong>
@@ -374,19 +387,8 @@
         </div>
       </div>
 
-      <!-- generic intake: tracks 01, 02, 04 -->
-      <form class="intake-form" id="genericForm">
-        <div class="form-grid">
-          <div class="form-field"><label for="gName">Name</label><input type="text" id="gName" required /></div>
-          <div class="form-field"><label for="gContact">Email or WhatsApp</label><input type="text" id="gContact" required /></div>
-          <div class="form-field full"><label for="gBusiness">Business / Project</label><input type="text" id="gBusiness" /></div>
-          <div class="form-field full"><label for="gMessage">What are you building?</label><textarea id="gMessage" placeholder="Objective, timeline, and scale..."></textarea></div>
-        </div>
-        <div class="form-submit-row"><button type="submit" class="btn">Start the Conversation</button></div>
-      </form>
-
-      <!-- Track 03 dynamic intake: Local Brand 360° Digital Investment -->
-      <form class="intake-form" id="track3Form" hidden>
+      <!-- Local Brand 360° Digital Investment intake -->
+      <form class="intake-form" id="track3Form">
         <div class="form-grid">
           <div class="form-field">
             <label for="t3Business">Business Name</label>
@@ -498,51 +500,15 @@
   }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
   revealEls.forEach(function(el){ io.observe(el); });
 
-  // ---- track selector + dynamic intake form ----
+  // ---- 360° Digital Investment intake form ----
   (function(){
-    var pills = document.querySelectorAll('.track-pill');
-    var banner = document.getElementById('calloutBanner');
-    var genericForm = document.getElementById('genericForm');
     var track3Form = document.getElementById('track3Form');
-    if(!genericForm || !track3Form) return;
-
-    function selectTrack(track){
-      pills.forEach(function(p){ p.classList.toggle('active', p.dataset.track === track); });
-      var isTrack3 = track === '3';
-      banner.hidden = !isTrack3;
-      genericForm.hidden = isTrack3;
-      track3Form.hidden = !isTrack3;
-    }
-
-    pills.forEach(function(p){
-      p.addEventListener('click', function(){ selectTrack(p.dataset.track); });
-    });
-
-    // secondary entry points (e.g. the featured Track 03 card's "Explore This Track" link)
-    document.querySelectorAll('[data-track-link]').forEach(function(el){
-      el.addEventListener('click', function(){ selectTrack(el.getAttribute('data-track-link')); });
-    });
+    if(!track3Form) return;
 
     function buildMailto(subject, bodyLines){
       var body = bodyLines.join('\n');
       return 'mailto:hello@infinex.tech?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     }
-
-    genericForm.addEventListener('submit', function(e){
-      e.preventDefault();
-      var name = document.getElementById('gName').value;
-      var contact = document.getElementById('gContact').value;
-      var business = document.getElementById('gBusiness').value;
-      var message = document.getElementById('gMessage').value;
-      var lines = [
-        'Name: ' + name,
-        'Email/WhatsApp: ' + contact,
-        'Business/Project: ' + business,
-        '',
-        message
-      ];
-      window.location.href = buildMailto('New Collaboration Inquiry — ' + (business || name), lines);
-    });
 
     track3Form.addEventListener('submit', function(e){
       e.preventDefault();
@@ -559,7 +525,7 @@
       var city = document.getElementById('t3City').value;
 
       var lines = [
-        'TRACK 03 — LOCAL BRAND 360° DIGITAL INVESTMENT',
+        '360° DIGITAL INVESTMENT PROGRAM — LOCAL BRAND APPLICATION',
         '',
         'Business Name: ' + business,
         'Sector: ' + sector,
